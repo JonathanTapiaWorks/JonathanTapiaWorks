@@ -1,16 +1,18 @@
-## Hi there 👋
+# Morning, I'm JonathanTapiaWorks 🎮
 
-<!--
-**JonathanTapiaWorks/JonathanTapiaWorks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer who is never far from thrifting
 
-Here are some ideas to get you started:
+- `Rust & WebAssembly`
+- `TypeScript & Next.js`
+- `Rust`
+- `Rust & Linux`
+- `Python & SQL`
+- `Go & PostgreSQL`
+- `Python, Go & Rust`
+- Native Hungarian, conversational Swedish
+- 🗣️ Conversational Romanian
+- 💬 Ask me about Linux
+- 🔭 Currently building a static site generator
+- ⚡ Loves writing and reading
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Have a good one!_
